@@ -1,0 +1,82 @@
+.about2{
+    display: flex;
+    justify-content: center;
+    letter-spacing: 10px;
+    font-size: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-top: 70px;
+}
+
+.wrap{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 100px;
+}
+.abtpara{
+    line-height: 40px;
+    font-size: 20px;
+    letter-spacing: 2px;
+    padding-top: 20px;
+}
+
+.image1{
+    width: 600px;
+}
+
+
+.team{
+    padding-top: 90px;
+}
+.team1{
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+    letter-spacing: 5px;
+    font-size: 45px;
+}
+
+.team2{
+    display: flex;
+    justify-content: center;
+    letter-spacing: 2px;
+    font-size: 20px;
+}
+
+.imagejames{
+    width: 450px;
+    height: 450px;
+}
+.wrap1{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 50px;
+}
+
+.paraj{
+    letter-spacing: 2px;
+    line-height: 25px;
+    font-size: 20px;
+}
+.post{
+    font-size: 20px;
+}
+
+.cons{
+    width: 200px;
+    height: 50px;
+    background-color: white;
+    color: navy;
+    font-size: 17px;
+    border: 2px solid navy;
+}
+
+.free{
+    display: flex;
+    justify-content: center;
+    margin-top: 70px;
+}
+
+.cons:hover{
+    background-color: navy;
+    color: white;
+}

@@ -1,0 +1,271 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    background-color: #0C3C60;
+    color: white;
+}
+
+.nav3{
+    list-style-type: none;
+    display: flex;
+    gap: 50px;
+    font-size: 25px;
+    padding-right: 40px;
+    padding-top: 35px;
+}
+
+.nav1{
+    padding-left: 50px;
+    font-size: 30px;
+}
+
+.libre-baskerville-regular {
+  font-family: "Libre Baskerville", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.img1{
+    width: 100%;
+}
+.img{
+    position: relative;
+    text-align: center;
+}
+
+.text-frame{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,50%);
+    background-color: white;
+    padding: 60px 80px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.text-frame h1{
+    margin: 0 0 15px 0;
+    font-size: 50px;
+    letter-spacing: 2px;
+}
+
+.text-frame h2{
+    font-size: 25px;
+}
+
+
+
+.btn1{
+    width: 200px;
+    height: 50px;
+    background-color: white;
+    color: navy;
+    font-size: 17px;
+    border: 2px solid navy;
+}
+
+.fa-user{
+    color: white;
+    z-index: -1;
+}
+
+.spc{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 130px;
+}
+
+.services{
+    letter-spacing: 2px;
+    line-height: 25px;
+    font-size: 18px;
+}
+
+.services h1{
+    display: flex;
+    justify-content: center;
+}
+
+.services p{
+    position: relative;
+    top: 30px;
+}
+
+.btn2{
+    height: 50px;
+    width: 130px;
+    background-color: white;
+    color: #0C3C60;
+    border: 2px solid #0C3C60;
+    font-size: 15px;
+    position: relative;
+    left: 120px;
+    top: 60px;
+}
+.btn2:hover{
+    background-color: #0C3C60;
+    color: white;
+}
+
+.btn1:hover{
+    background-color: #0C3C60;
+    color: white;
+}
+
+.img3{
+    position: relative;
+    text-align: center;
+}
+
+.img4{
+    opacity: 0.5px;
+    width: 100%;
+    height: 700px;
+    filter: sepia(20%) saturate(200%) hue-rotate(180deg) brightness(1.2);
+    z-index: -1;
+}
+
+.about-content{
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%,-160%);
+    text-align: center;
+    max-width: 800px;
+    color: #0C3C60;
+}
+
+.btn3{
+    height: 50px;
+    width: 130px;
+    background-color: white;
+    color: #0C3C60;
+    border: 2px solid navy;
+    font-size: 15px;
+    position: relative;
+    top: 30px;
+}
+
+.btn3:hover{
+    background-color: #0C3C60;
+    color: white;
+}
+
+.para1{
+    word-spacing: 2px;
+}
+
+.about-content h1{
+    position: relative;
+    bottom: 30px;
+}
+
+.name{
+    display: flex;
+    justify-content: space-around;
+    font-size: 30px;
+
+}
+
+.testimonals h1{
+   color: #0C3C60;
+   font-size: 60px;
+}
+
+.testimonals i{
+    font-size: 20px;
+}
+
+
+
+.contact1{
+    background-color: #0C3C60;
+    color: white;
+    font-size: 40px;
+    padding-top: 30px;
+}
+
+.email{
+    display: flex;
+    justify-content: space-around;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+.message{
+    padding-left: 180px;
+    padding-top: 50px;
+}
+.in{
+    border: 2px solid black;
+    width: 400px;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+    background-color: #0C3C60;
+    
+}
+.msg{
+    width: 1200px;
+}
+
+.btn4{
+    height: 50px;
+    width: 230px;
+    background-color: white;
+    color: #0C3C60;
+    border: 2px solid navy;
+    font-size: 20px;
+}
+.submit{
+    display: flex;
+    justify-content: end;
+    padding-right: 180px;
+    padding-top: 40px;
+
+}
+
+.btn4:hover{
+    background-color: #0C3C60;
+    color: white;
+    border: 2px solid white;
+    font-size: 20px;
+}
+
+.img6{
+    height: 400px;
+    width: 70%;
+    padding-top: 50px;
+    padding-left: 220px;
+}
+.footer{
+    display: flex;
+    justify-content: space-around;
+    background-color: #072135;
+    color: white;
+    padding-top: 50px;
+}
+
+.list1{
+    list-style-type: none;
+    font-size: 20px;
+    line-height: 35px;
+    position: relative;
+    right: 20px;
+}
+.list2{
+    list-style-type: none;
+    font-size: 20px;
+    line-height: 30px;
+}
+.socials p{
+    font-size: 20px;
+}
+
+.eve p{
+    font-size: 20px;
+}
+
+.footer h1{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}

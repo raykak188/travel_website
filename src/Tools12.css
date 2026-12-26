@@ -1,0 +1,76 @@
+.tools1{
+    font-size: 60px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    display:flex;
+    justify-content: center;
+    color: navy;
+    padding-top: 50px;
+}
+
+.tips1{
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.files{
+    padding-left: 170px;
+    font-size: 25px;
+    padding-top: 60px;
+}
+
+.search{
+    display: flex;
+    justify-content: end;
+}
+
+.input1{
+    margin-right: 230px;
+    width: 450px;
+    height: 40px;
+    font-size: 20px;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+}
+
+.item{
+    display: flex;
+    justify-content: space-evenly;
+    font-size: 25px;
+    gap: 60px;
+}
+
+.lists{
+    display: flex;
+    list-style-type: none;
+    font-size: 25px;
+    gap: 60px;
+}
+
+.wrapper{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 100px;
+    border-bottom: 1px gray solid;
+    
+}
+.check{
+    height: 30px;
+    width: 40px;
+    position: relative;
+    top: 20px;
+}
+
+.mrkt{
+    position: relative;
+    right: 35px;
+}
+
+.check1{
+    height: 30px;
+    width: 40px;
+    position: relative;
+    top: 20px;
+    right: 40px;
+}
